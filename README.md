@@ -1,4 +1,4 @@
-# Cześć, jestem Kamil 👋
+# Cześć 👋
 
 ### Junior Full-Stack Developer · JavaScript / TypeScript
 
