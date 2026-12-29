@@ -104,8 +104,6 @@ Q&A platform built with **React and Symfony**, featuring JWT authentication, CRU
 
 ### Full Stack Open · University of Helsinki
 
-### Full Stack Open · University of Helsinki
-
 Completed:
 - **Parts 0–7:** Full-stack web development with React, Node.js, Express, REST APIs, state management, authentication and testing.
 - **Part 9:** TypeScript.
