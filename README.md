@@ -60,7 +60,7 @@ I also have project experience with **PHP / Symfony and Python / Flask**.
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
 </p>
 
-**Also worked with:** LangChain · Python · Flask · Pandas · NumPy · PHP · Symfony · SQL · C · C++
+**Also worked with:** LangChain · Python · Flask · Pandas · NumPy · PHP · Symfony · C · C++
 
 ---
 
