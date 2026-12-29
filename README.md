@@ -1,10 +1,10 @@
 # Welcome 👋
 
-### Junior Full-Stack Developer · JavaScript / TypeScript
+### Full-Stack Development · JavaScript / TypeScript
 
 MSc graduate in **Electronic Information Processing** from **Jagiellonian University**.
 
-I'm a junior developer focused on building web applications, primarily using **JavaScript / TypeScript**, with an emphasis on **React, Node.js and Express**.
+I'm focused on building web applications, primarily using **JavaScript / TypeScript**, with an emphasis on **React, Node.js and Express**.
 
 I also have project experience with **PHP / Symfony and Python / Flask**.
 
