@@ -104,11 +104,14 @@ Q&A platform built with **React and Symfony**, featuring JWT authentication, CRU
 
 ### Full Stack Open · University of Helsinki
 
+### Full Stack Open · University of Helsinki
+
 Completed:
-- **Parts 0–7 and 9 (TypeScript)**.
-- **Part 11 · CI/CD**
-- **Part 12 · Containers**
-- **Part 13 · Relational Databases**
+- **Parts 0–7:** Full-stack web development with React, Node.js, Express, REST APIs, state management, authentication and testing.
+- **Part 9:** TypeScript.
+- **Part 11:** CI/CD.
+- **Part 12:** Containers (Docker).
+- **Part 13:** Relational databases.
 - **Part 14 · Next.js**
 
 [Full Stack Open](https://fullstackopen.com/en/)
