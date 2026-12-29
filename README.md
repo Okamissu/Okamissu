@@ -2,10 +2,10 @@
 
 ### Junior Full-Stack Developer · JavaScript / TypeScript
 
-Absolwent studiów licencjackich, a obecnie student studiów magisterskich **Elektronicznego Przetwarzania Informacji** na **Uniwersytecie Jagiellońskim**.
+Absolwent studiów licencjackich i magisterskich **Elektronicznego Przetwarzania Informacji** na **Uniwersytecie Jagiellońskim**.
 
 Tworzę aplikacje webowe i rozwijam się w kierunku **Full-Stack Development**. 
-Najbliżej mi do **JavaScript / TypeScript**, szczególnie **React, Node.js i Express**. Mam również doświadczenie z **PHP / Symfony, Pythonem, SQL i NoSQL**.
+Najbliżej mi do **JavaScript / TypeScript**, szczególnie **React, Node.js i Express**. Mam również doświadczenie z **PHP / Symfony, Pythonem / Flask**.
 
 <p align="left">
   <a href="https://github.com/Okamissu">
