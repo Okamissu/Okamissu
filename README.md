@@ -100,39 +100,36 @@ Q&A platform built with **React and Symfony**, featuring JWT authentication, CRU
 
 **Jagiellonian University**
 
-**MSc · Electronic Information Processing** · 2024–2026
+**MSc · Electronic Information Processing** · 2024–2026 **Grade: 5.0**
 
 **BSc · Electronic Information Processing** · 2020–2023 · **Grade: 5.0**
 
 ---
 
-## 📚 Currently Learning
+## 📚 Courses
 
 ### Full Stack Open · University of Helsinki
 
-Completed **Parts 0–7 and 9 (TypeScript)**.
-
-Currently working through:
-
-**Part 11 · CI/CD → Part 12 · Containers → Part 13 · Relational Databases → Part 14 · Next.js**
+Completed:
+- **Parts 0–7 and 9 (TypeScript)**.
+- **Part 11 · CI/CD**
+- **Part 12 · Containers**
+- **Part 13 · Relational Databases**
+- **Part 14 · Next.js**
 
 [Full Stack Open](https://fullstackopen.com/en/)
 
-Also completed learning paths in **Frontend Development** and **AI Engineering** at Scrimba.
+### Scrimba
+Completed learning paths in:
+- **Frontend Development**
+- **AI Engineering**
 
 ---
 
 ## 🎯 Looking For
 
-I'm currently looking for a **Junior Developer** position, particularly in:
+I'm currently looking for a **Junior** position, particularly in:
 
 **Full-Stack · Frontend · Backend · Testing / QA**
 
-I'm looking for a team where I can contribute to real projects, learn from experienced developers and continue developing strong software engineering practices.
-
----
-
-
-<p align="center">
-  <i>Building, testing, learning, and shipping.</i>
-</p>
+I'm looking for a team where I can contribute to real projects, learn from seasoned developers and continue developing good practices.
