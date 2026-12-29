@@ -1,26 +1,20 @@
-# Cześć 👋
+# Welcome 👋
 
 ### Junior Full-Stack Developer · JavaScript / TypeScript
 
-Absolwent studiów licencjackich i magisterskich **Elektronicznego Przetwarzania Informacji** na **Uniwersytecie Jagiellońskim**.
+MSc graduate in **Electronic Information Processing** from **Jagiellonian University**.
 
-Tworzę aplikacje webowe i rozwijam się w kierunku **Full-Stack Development**. 
-Najbliżej mi do **JavaScript / TypeScript**, szczególnie **React, Node.js i Express**. Mam również doświadczenie z **PHP / Symfony, Pythonem / Flask**.
+I'm a junior developer focused on building web applications, primarily using **JavaScript / TypeScript**, with an emphasis on **React, Node.js and Express**.
 
-<p align="left">
-  <a href="https://github.com/Okamissu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/kamil-kobylarz1/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+I also have project experience with **PHP / Symfony and Python / Flask**.
+
+[GitHub](https://github.com/Okamissu) · [LinkedIn](https://www.linkedin.com/in/kamil-kobylarz1/)
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Primary
+### Core Stack
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
@@ -57,7 +51,7 @@ Najbliżej mi do **JavaScript / TypeScript**, szczególnie **React, Node.js i Ex
   <img src="https://img.shields.io/badge/Supertest-000000?style=flat&logo=node.js&logoColor=white" alt="Supertest">
 </p>
 
-### Tools & Currently Learning
+### Tools & Additional Technologies
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
@@ -66,7 +60,7 @@ Najbliżej mi do **JavaScript / TypeScript**, szczególnie **React, Node.js i Ex
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
 </p>
 
-**Also worked with:** LangChain · Python · Flask · Pandas · NumPy · PHP · Symfony · SQL · C · C++
+**Also worked with:** Next.js · LangChain · Python · Flask · Pandas · NumPy · PHP · Symfony · SQL · C · C++
 
 ---
 
@@ -124,12 +118,14 @@ Completed learning paths in:
 - **Frontend Development**
 - **AI Engineering**
 
+[Scrimba](https://scrimba.com/)
+
 ---
 
 ## 🎯 Looking For
 
-I'm currently looking for a **Junior** position, particularly in:
+I'm currently looking for my **first professional opportunity** as a developer, particularly in:
 
-**Full-Stack · Frontend · Backend · Testing / QA**
+**Junior Full-Stack · Frontend · Backend · Testing / QA**
 
-I'm looking for a team where I can contribute to real projects, learn from seasoned developers and continue developing good practices.
+I'm eager to contribute to real-world projects, learn from experienced developers, and grow as part of a collaborative team.
